@@ -1,0 +1,14 @@
+{
+  "name": "textstyle",
+  "owner": {
+    "name": "fedoroko"
+  },
+  "description": "The textstyle plugin: rules and checks for technical text that people and agents read.",
+  "plugins": [
+    {
+      "name": "textstyle",
+      "source": "./",
+      "description": "Rules and checks for technical text that people and agents read: skills, agent prompts, CLAUDE.md and AGENTS.md, specs, READMEs."
+    }
+  ]
+}

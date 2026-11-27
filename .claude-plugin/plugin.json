@@ -1,0 +1,9 @@
+{
+  "name": "textstyle",
+  "version": "0.1.0",
+  "description": "Rules and checks for technical text that people and agents read: skills, agent prompts, CLAUDE.md and AGENTS.md, specs, READMEs.",
+  "author": {
+    "name": "fedoroko"
+  },
+  "license": "MIT"
+}
