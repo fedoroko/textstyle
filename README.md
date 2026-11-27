@@ -36,15 +36,16 @@ python3 skills/tech-writing/scripts/lint.py <files or directories>
   Or in a terminal session, `/plugin install textstyle --marketplace fedoroko/textstyle` (Claude Code
   2.1.275 or later). The plugin loads in sessions started after the install.
 
-- **Codex**: add the marketplace, then install `textstyle` from the plugin browser (`/plugins` in the
-  CLI, the Plugins tab in desktop):
+- **Codex**: from the shell,
 
   ```bash
   codex plugin marketplace add fedoroko/textstyle
+  codex plugin install textstyle@textstyle
   ```
 
-  Codex doesn't trust plugin hooks on install. Review and trust them with `/hooks`, or the core isn't
-  loaded. After any change in `hooks/`, trust them again.
+  Or install `textstyle` from the plugin browser (`/plugins` in the CLI, the Plugins tab in desktop).
+  Then trust the hooks with `/hooks`: Codex doesn't trust plugin hooks on install, and without them
+  the core isn't loaded. After any change in `hooks/`, trust them again.
 
 - **Local copy, for development**: `claude --plugin-dir <path to this repository>`.
 
