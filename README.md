@@ -26,21 +26,15 @@ python3 skills/tech-writing/scripts/lint.py <files or directories>
 
 ## Install
 
-- **Claude Code**: in a session,
+- **Claude Code**: from the shell,
 
-  ```text
-  /plugin install textstyle --marketplace fedoroko/textstyle
+  ```bash
+  claude plugin marketplace add fedoroko/textstyle
+  claude plugin install textstyle@textstyle
   ```
 
-  On Claude Code older than 2.1.275, add the marketplace first, then install:
-
-  ```text
-  /plugin marketplace add fedoroko/textstyle
-  /plugin install textstyle@textstyle
-  ```
-
-  From the shell: `claude plugin marketplace add fedoroko/textstyle`, then
-  `claude plugin install textstyle@textstyle`.
+  Or in a terminal session, `/plugin install textstyle --marketplace fedoroko/textstyle` (Claude Code
+  2.1.275 or later). The plugin loads in sessions started after the install.
 
 - **Codex**: add the marketplace, then install `textstyle` from the plugin browser (`/plugins` in the
   CLI, the Plugins tab in desktop):
@@ -56,12 +50,12 @@ python3 skills/tech-writing/scripts/lint.py <files or directories>
 
 ## Not verified yet
 
-- Whether the SessionStart text reaches the model in both hosts.
+- Whether the SessionStart text reaches the model in Codex. In Claude Code it does.
 - Whether Codex accepts `hooks/hooks.json` in the same format as Claude Code, and whether plugin hooks
   run in the Codex CLI and not only in desktop.
 - Whether Codex installs a plugin that sits at the root of its marketplace
   (`.agents/plugins/marketplace.json` points to `./`).
-- How reliably the skill gets loaded.
+- How reliably the skill gets loaded. In one Claude Code run, a one-line CLAUDE.md edit loaded it.
 
 ## Where to change what
 
