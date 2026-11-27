@@ -40,7 +40,7 @@ python3 skills/tech-writing/scripts/lint.py <files or directories>
 
   ```bash
   codex plugin marketplace add fedoroko/textstyle
-  codex plugin install textstyle@textstyle
+  codex plugin add textstyle@textstyle
   ```
 
   Or install `textstyle` from the plugin browser (`/plugins` in the CLI, the Plugins tab in desktop).
@@ -51,11 +51,8 @@ python3 skills/tech-writing/scripts/lint.py <files or directories>
 
 ## Not verified yet
 
-- Whether the SessionStart text reaches the model in Codex. In Claude Code it does.
-- Whether Codex accepts `hooks/hooks.json` in the same format as Claude Code, and whether plugin hooks
-  run in the Codex CLI and not only in desktop.
-- Whether Codex installs a plugin that sits at the root of its marketplace
-  (`.agents/plugins/marketplace.json` points to `./`).
+- Whether the SessionStart hook runs in Codex once trusted. In Claude Code the core reaches the model;
+  in Codex the install works and the skill is listed, but untrusted hooks don't run.
 - How reliably the skill gets loaded. In one Claude Code run, a one-line CLAUDE.md edit loaded it.
 
 ## Where to change what
